@@ -1,60 +1,52 @@
-# Hello, I'm Aimen Cherif Mouaki	
-<a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+# 🎫 Help Desk Ticket Simulation
 
-[Brief Introduction - Remove this afterwards]
+**Author:** Aimen Cherif Mouaki  
+**Field:** IT Support / Help Desk  
+**Level:** Beginner–Intermediate  
+**Status:** ✅ Completed
 
-I am a recent graduate with a profound interest in technology and a dedication to solving complex problems.
+---
 
-## Objective
-[Provide Objective - Remove this afterwards]]
+## 📌 About This Project
 
-My journey in computer science has led me to develop a passion for cybersecurity, and I am now eager to transition into this field, specifically aiming to join a Security Operations Center (SOC) as a Tier 1 Analyst.
+This project simulates a real-world Help Desk environment. Each ticket represents a common IT support issue that end users face in a workplace. For every ticket, I document:
 
-## Skills
-[Provide skills and associated project. Make sure to hyperlink the project - Remove this afterwards]]
+- The user's reported issue
+- My troubleshooting process (step by step)
+- The resolution and outcome
+- SLA tracking and priority level
 
-| Skill                                         | Associated Project         |
-|-----------------------------------------------|----------------------------|
-| SIEM Implementation and Log Analysis          | <a href="https://google.com">Detection Lab</a>|
-| Network Traffic Monitoring and Attack Detection | <a href="https://google.com">Detection Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+This project demonstrates my ability to handle support requests professionally, think through problems logically, and document everything clearly — key skills for any IT Support or Help Desk role.
 
-## Tools
-[Provide tools and break them down into categories. Use ChatGPT to help create the link - Remove this afterwards]]
+---
 
-### Network
-<div>
-    <img src="https://img.shields.io/badge/-Wireshark-1679A7?&style=for-the-badge&logo=Wireshark&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Suricata-EF3B2D?&style=for-the-badge&logo=Suricata&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Zeek-777BB4?&style=for-the-badge&logo=Zeek&logoColor=white" />
-</div>
+## 🗂️ Tickets Overview
 
-### Endpoint
-<div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Velociraptor-4B275F?&style=for-the-badge&logo=Velociraptor&logoColor=white" />
-</div>
+| Ticket ID | Issue | Priority | Status |
+|-----------|-------|----------|--------|
+| [TICKET-001](tickets/TICKET-001-slow-computer.md) | Computer running very slow | Medium | ✅ Resolved |
+| [TICKET-002](tickets/TICKET-002-wifi-not-connecting.md) | Cannot connect to Wi-Fi | High | ✅ Resolved |
+| [TICKET-003](tickets/TICKET-003-password-reset.md) | Forgot Windows login password | High | ✅ Resolved |
+| [TICKET-004](tickets/TICKET-004-malware-detected.md) | Antivirus detected malware | Critical | ✅ Resolved |
+| [TICKET-005](tickets/TICKET-005-outlook-not-opening.md) | Outlook not opening | Medium | ✅ Resolved |
 
-### SIEM
-<div>
-    <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Splunk-000000?&style=for-the-badge&logo=Splunk&logoColor=white" />
-    <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
-</div>
+---
 
-## Certifications
-[Provide certifications that you have obtained. Use ChatGPT to help create the link - Remove this afterwards]]
-<div>
-<img src="https://img.shields.io/badge/-Security%2B-FF0000?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-Network%2B-007ACC?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-A%2B-4D4D4D?&style=for-the-badge&logo=CompTIA&logoColor=white" />
-<img src="https://img.shields.io/badge/-CDSA-006400?&style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/-CCD-000080?&style=for-the-badge&logoColor=white" />
-</div>
+## 🛠️ Skills Demonstrated
 
-## Projects
-- Detection Lab
-- SOC Automation Project
+- End-user support and communication
+- Hardware & software troubleshooting
+- Windows OS support
+- Network connectivity troubleshooting
+- Malware detection and removal
+- SLA awareness and ticket prioritization
+- Clear technical documentation
+
+---
+
+## 📬 Contact
+
+- **Email:** aimenmouaki53@gmail.com  
+- **LinkedIn:** [linkedin.com/in/aimencherifmouaki](https://linkedin.com/in/aimencherifmouaki)  
+- **Portfolio:** [aimenmouaki.github.io](https://aimenmouaki.github.io)
+
